@@ -1,0 +1,78 @@
+.app {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 3.5rem;
+  color: #e2e8f0;
+  text-align: center;
+  font-family: "Press Start 2P", system-ui, sans-serif;
+}
+
+.header h1 {
+  margin: 0 0 0.5rem;
+  letter-spacing: 0.2em;
+  font-size: 1.8rem;
+}
+
+.header p {
+  margin: 0 0 1.5rem;
+  color: #94a3b8;
+  font-size: 0.65rem;
+}
+
+.score {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto 1rem;
+  max-width: 640px;
+  font-size: 0.8rem;
+  color: #38bdf8;
+}
+
+.panel {
+  position: relative;
+  display: inline-block;
+  border: 4px solid #22d3ee;
+  background: #0b1020;
+  box-shadow: 0 0 0 4px #0b1020, 0 18px 0 rgba(0, 0, 0, 0.6);
+}
+
+canvas {
+  display: block;
+  image-rendering: pixelated;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(3, 7, 18, 0.75);
+  color: #facc15;
+  font-size: 0.9rem;
+  text-shadow: 0 0 8px rgba(250, 204, 21, 0.6);
+}
+
+.controls {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  font-family: inherit;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  padding: 0.65rem 1.3rem;
+  border: 3px solid #22d3ee;
+  background: #0f172a;
+  color: #22d3ee;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #22d3ee;
+  color: #0b1020;
+}
